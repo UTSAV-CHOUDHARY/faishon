@@ -1,0 +1,6 @@
+{
+  "name": "Aura Athletics",
+  "description": "Bespoke private athletic sanctuary in London offering Olympic-grade strength training, therapeutic thermal recovery suites, master coaching, and real-time member concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
